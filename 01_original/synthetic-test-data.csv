@@ -1,0 +1,11 @@
+sale_id,date,region,product,units,price,cost
+SALE-9001,2026-02-01,East,Product 1,10,200,25
+SALE-9002,2026-02-02,West,Product 2,15,150,30
+SALE-9001,2026-02-01,East,Product 1,10,200,25
+SALE-9003,2026-02-03,North,Product 3,,180,28
+SALE-9004,2026-02-04,South,Product 4,8,-150,22
+SALE-9005,2026-02-05,East,Product 5,20,120,26
+SALE-9006,2026-02-06,West,Product 1,12,210,24
+SALE-9007,2026-02-07,North,Product 2,5,300,31
+SALE-9008,2026-02-08,South,Product 3,18,175,27
+SALE-9009,2026-02-09,East,Product 4,9,260,29

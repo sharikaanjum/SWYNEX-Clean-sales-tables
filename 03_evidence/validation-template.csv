@@ -1,0 +1,5 @@
+test_id,test_case,expected,observed,pass_fail,evidence,,,,
+T01,Normal input: practice-data.csv,"160 rows load; column types set (sale_id text, date date, units/price/cost whole number); duplicate audit returns 0 rows",Status bar showed 160 rows. Column icons set correctly. Audit table showed 'This table is empty'.,Pass,02_types.png; 03_audit_zero_duplicates.png,,,,
+T02,Missing or empty input: synthetic-test-data.csv,The empty units value for SALE-9003 stays as null; it is not filled or deleted,SALE-9003 showed null in the units column. Row was still present.,Pass,05_missing_units_null.png,,,,
+T03,Constraint violation: duplicate sale_id in synthetic-test-data.csv,Audit query lists SALE-9001 with Count = 2,"Audit table showed one row: SALE-9001, Count 2.",Pass,04_audit_finds_duplicate.png,,,,
+T04,Constraint violation: negative price,Filtering price < 0 returns only SALE-9004,Filtering price less than 0 returned only SALE-9004 (price -150). Filter step was removed afterwards.,Pass,06_negative_price.png,,,,
